@@ -66,8 +66,8 @@ I work across the entire stack: building responsive interfaces with **React, Nex
     </td>
     <td width="50%" valign="top">
       <h3>🔗 <a href="https://github.com/frksarkar/url-shortener-frontend">URL Shortener — Frontend</a></h3>
-      <p>Modern dashboard built with the Next.js App Router, Radix UI, theme switching, Zod-validated forms and link analytics charts.</p>
-      <p><code>Next.js 16</code> <code>React 19</code> <code>TypeScript</code> <code>Radix UI</code> <code>Zod</code> <code>Recharts</code></p>
+      <p>Modern URL shortener dashboard with auth flow, link management, search &amp; sort, click stats and persistent sessions.</p>
+      <p><code>Next.js 16</code> <code>React 19</code> <code>TypeScript</code> <code>Tailwind CSS 4</code> <code>Axios</code></p>
       <p><a href="https://url-s-fend-lemon.vercel.app/"><b>Live Demo</b></a> · <a href="https://github.com/frksarkar/url-shortener-frontend">Source Code</a></p>
     </td>
   </tr>
@@ -87,7 +87,7 @@ I work across the entire stack: building responsive interfaces with **React, Nex
   </tr>
 </table>
 
-> 🧰 **More on GitHub:** [Structurize](https://github.com/frksarkar/Structurize) — open-source Python project scaffolder · [Diary Book](https://github.com/frksarkar/diary-book) — Flutter diary app · [Problem Solving Journey](https://github.com/frksarkar/problem-solving-journey) — JavaScript DSA practice
+> 🧰 **More on GitHub:** [Structurize](https://github.com/frksarkar/Structurize) — open-source Python project scaffolder · [Diary Book](https://github.com/frksarkar/diary-book) — Flutter web diary app with Firebase · [Problem Solving Journey](https://github.com/frksarkar/problem-solving-journey) — JavaScript DSA practice
 
 ---
 
