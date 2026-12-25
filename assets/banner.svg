@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" width="1280" height="420" role="img" aria-label="Omar Faruk Sarkar — Full-Stack Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070B14"/>
+      <stop offset="0.45" stop-color="#0B1120"/>
+      <stop offset="0.72" stop-color="#131A2E"/>
+      <stop offset="1" stop-color="#2E1220"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38BDF8"/>
+      <stop offset="0.55" stop-color="#818CF8"/>
+      <stop offset="1" stop-color="#FB7185"/>
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F43F5E"/>
+      <stop offset="1" stop-color="#FB923C"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0F1A2E"/>
+      <stop offset="1" stop-color="#0A1120"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.45"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#FB7185" stop-opacity="0.45"/>
+    </linearGradient>
+    <radialGradient id="blueGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="redGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FB7185" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#FB7185" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="violetGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#818CF8" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#818CF8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+    <clipPath id="frame">
+      <rect x="0" y="0" width="1280" height="420" rx="26"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <!-- Background -->
+    <rect x="0" y="0" width="1280" height="420" fill="url(#bg)"/>
+    <rect x="0" y="0" width="1280" height="420" fill="url(#grid)"/>
+    <circle cx="120" cy="20" r="300" fill="url(#blueGlow)"/>
+    <circle cx="1220" cy="410" r="340" fill="url(#redGlow)"/>
+    <circle cx="700" cy="210" r="280" fill="url(#violetGlow)"/>
+
+    <!-- Particle constellation -->
+    <g stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1">
+      <line x1="690" y1="44" x2="1262" y2="52"/>
+      <line x1="1262" y1="52" x2="1268" y2="392"/>
+      <line x1="690" y1="44" x2="712" y2="384"/>
+      <line x1="712" y1="384" x2="1268" y2="392"/>
+      <line x1="690" y1="44" x2="712" y2="384"/>
+    </g>
+    <g fill="#38BDF8">
+      <circle cx="690" cy="44" r="3" fill-opacity="0.75"/>
+      <circle cx="1262" cy="52" r="2.5" fill-opacity="0.55"/>
+      <circle cx="1268" cy="392" r="3" fill-opacity="0.7"/>
+      <circle cx="712" cy="384" r="2.5" fill-opacity="0.55"/>
+    </g>
+    <g fill="#FB7185">
+      <circle cx="1232" cy="120" r="2" fill-opacity="0.7"/>
+      <circle cx="705" cy="120" r="1.8" fill-opacity="0.5"/>
+      <circle cx="1216" cy="336" r="2" fill-opacity="0.6"/>
+    </g>
+
+    <!-- Left: intro -->
+    <g font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif">
+      <!-- Availability pill -->
+      <rect x="72" y="68" width="334" height="36" rx="18" fill="#38BDF8" fill-opacity="0.10" stroke="#38BDF8" stroke-opacity="0.38"/>
+      <circle cx="95" cy="86" r="9" fill="#34D399" fill-opacity="0.18"/>
+      <circle cx="95" cy="86" r="4.5" fill="#34D399"/>
+      <text x="112" y="91" font-size="13.5" font-weight="700" letter-spacing="1.5" fill="#7DD3FC">AVAILABLE FOR NEW OPPORTUNITIES</text>
+
+      <!-- Name -->
+      <text x="70" y="182" font-size="66" font-weight="800" letter-spacing="-1" fill="#FFFFFF">Omar Faruk Sarkar</text>
+
+      <!-- Role -->
+      <text x="72" y="242" font-size="40" font-weight="700" fill="url(#accent)">Full-Stack Engineer</text>
+
+      <!-- Accent divider -->
+      <rect x="72" y="264" width="78" height="4" rx="2" fill="url(#lineGrad)"/>
+
+      <!-- Tagline -->
+      <text x="72" y="306" font-size="19" fill="#A8B6CC">I build scalable, user-focused web applications — from</text>
+      <text x="72" y="334" font-size="19" fill="#A8B6CC">pixel-perfect interfaces to secure APIs and databases.</text>
+
+      <!-- Tech pills -->
+      <g font-size="14" font-weight="600" font-family="Consolas, 'SF Mono', Menlo, monospace">
+        <rect x="72" y="358" width="78" height="30" rx="8" fill="#FFFFFF" fill-opacity="0.05" stroke="#38BDF8" stroke-opacity="0.35"/>
+        <text x="90" y="378" fill="#7DD3FC">React</text>
+        <rect x="160" y="358" width="96" height="30" rx="8" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.14"/>
+        <text x="178" y="378" fill="#E2E8F0">Next.js</text>
+        <rect x="266" y="358" width="118" height="30" rx="8" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.14"/>
+        <text x="284" y="378" fill="#E2E8F0">TypeScript</text>
+        <rect x="394" y="358" width="96" height="30" rx="8" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.14"/>
+        <text x="412" y="378" fill="#E2E8F0">Node.js</text>
+        <rect x="500" y="358" width="104" height="30" rx="8" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.14"/>
+        <text x="518" y="378" fill="#E2E8F0">Express</text>
+        <rect x="614" y="358" width="104" height="30" rx="8" fill="#FFFFFF" fill-opacity="0.05" stroke="#FB7185" stroke-opacity="0.38"/>
+        <text x="632" y="378" fill="#FDA4AF">MongoDB</text>
+      </g>
+    </g>
+
+    <!-- Right: code editor window -->
+    <g>
+      <rect x="748" y="58" width="464" height="304" rx="16" fill="url(#panel)" stroke="#1E293B" stroke-width="1.5"/>
+      <!-- Title bar -->
+      <path d="M 764 58 H 1196 A 16 16 0 0 1 1212 74 V 98 H 748 V 74 A 16 16 0 0 1 764 58 Z" fill="#0B1424"/>
+      <line x1="748" y1="98" x2="1212" y2="98" stroke="#1E293B" stroke-width="1.5"/>
+      <circle cx="774" cy="78" r="6" fill="#F87171"/>
+      <circle cx="796" cy="78" r="6" fill="#FBBF24"/>
+      <circle cx="818" cy="78" r="6" fill="#34D399"/>
+      <rect x="846" y="66" width="124" height="24" rx="6" fill="#16233B"/>
+      <text x="908" y="82.5" text-anchor="middle" font-family="Consolas, 'SF Mono', Menlo, monospace" font-size="12.5" fill="#A8B6CC">engineer.ts</text>
+      <text x="1186" y="82.5" text-anchor="end" font-family="Consolas, 'SF Mono', Menlo, monospace" font-size="12" fill="#475569">TS</text>
+
+      <!-- Code -->
+      <text x="770" y="130" xml:space="preserve" font-family="Consolas, 'SF Mono', Menlo, monospace" font-size="14" fill="#94A3B8">
+        <tspan x="770" dy="0"><tspan fill="#C084FC">const</tspan><tspan fill="#7DD3FC"> omar</tspan> = {</tspan>
+        <tspan x="770" dy="21">  <tspan fill="#93C5FD">role</tspan>: <tspan fill="#86EFAC">"Full-Stack Engineer"</tspan>,</tspan>
+        <tspan x="770" dy="21">  <tspan fill="#93C5FD">stack</tspan>: {</tspan>
+        <tspan x="770" dy="21">    <tspan fill="#93C5FD">frontend</tspan>: [<tspan fill="#86EFAC">"React", "Next.js", "TypeScript"</tspan>],</tspan>
+        <tspan x="770" dy="21">    <tspan fill="#93C5FD">backend</tspan>:  [<tspan fill="#86EFAC">"Node.js", "Express", "MongoDB"</tspan>],</tspan>
+        <tspan x="770" dy="21">    <tspan fill="#93C5FD">styling</tspan>:  [<tspan fill="#86EFAC">"Tailwind CSS"</tspan>],</tspan>
+        <tspan x="770" dy="21">    <tspan fill="#93C5FD">realtime</tspan>: <tspan fill="#86EFAC">"Socket.IO"</tspan>,</tspan>
+        <tspan x="770" dy="21">  },</tspan>
+        <tspan x="770" dy="21">  <tspan fill="#93C5FD">values</tspan>: [<tspan fill="#86EFAC">"clean code", "performance", "UX"</tspan>],</tspan>
+        <tspan x="770" dy="21">  <tspan fill="#93C5FD">openToWork</tspan>: <tspan fill="#FBBF24">true</tspan>,</tspan>
+        <tspan x="770" dy="21">};</tspan>
+      </text>
+      <rect x="788" y="332" width="8" height="16" rx="1.5" fill="#38BDF8">
+        <animate attributeName="opacity" values="1;0.15;1" dur="1.2s" repeatCount="indefinite"/>
+      </rect>
+      <!-- soft reflection under window -->
+      <rect x="748" y="362" width="464" height="26" rx="13" fill="#38BDF8" fill-opacity="0.07"/>
+    </g>
+  </g>
+
+  <!-- Frame border -->
+  <rect x="1" y="1" width="1278" height="418" rx="25" fill="none" stroke="url(#borderGrad)" stroke-width="2"/>
+</svg>
