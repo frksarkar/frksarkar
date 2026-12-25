@@ -5,7 +5,7 @@
 <div align="center">
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-frksarkar.com-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.frksarkar.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Omar_Faruk_Sarkar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/frk-sarkar/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/frk-sarkar/)
 [![X](https://img.shields.io/badge/X-@frk__sarkar-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/frk_sarkar)
 [![Email](https://img.shields.io/badge/Email-frksarkar1@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:frksarkar1@gmail.com)
 
